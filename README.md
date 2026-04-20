@@ -36,7 +36,7 @@ The system supports:
   - 25–28°C → Speed 1
   - 28–31°C → Speed 2
   - 31–34°C → Speed 3
-  - >34°C → Speed 4
+  - 34°C → Speed 4
 
 **2. Manual Mode**
 - Controlled via:
